@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "channel": "internal",
-  "version": "1.0.40",
+  "version": "1.0.41",
   "nativeSchema": 1,
   "bundleUrl": "https://raw.githubusercontent.com/hyunahch/dc_reports/main/bjjnote-ota/bundle.zip",
-  "sha256": "ff22a4cbd2dc441f145caa94dfad1d68f3d7836e781baab0b64fce7c7b783e44",
-  "releaseNotes": "9월 21일~11월 21일 누적 2차 검증 복습 메모 및 OTA 적용 안정화. 미확정 기술과 확인된 설명을 구분했습니다.",
-  "publishedAt": "2026-11-24T07:04:58.636Z",
-  "sourceCommit": "000798c4a3cd352964f9950d99562b1aa0c3c30e",
-  "mirroredAt": "2026-11-24T07:55:20.923Z"
+  "sha256": "0b73c5d2c407f5d8d45a18a76df260c6dc7b34c54d8d4cb7579eeb5d1ea08a16",
+  "releaseNotes": "11월 23~27일 및 12월 2~5일 수업 기록 38개와 복습 포인트 추가. 오픈가드 패스·방어, 마운트 탈출, 초크, 터틀, 니컷 계열, 레슬업 진입 후보, 스탠딩 가드 풀·테이크다운, 하프가드 공방을 보강. 미확정 변형 구분.",
+  "publishedAt": "2026-12-06T13:23:41.583Z",
+  "sourceCommit": "0edfeb16696fab4b0e9322b585f98251ca700b89",
+  "mirroredAt": "2026-12-06T13:28:54.119Z"
 }
