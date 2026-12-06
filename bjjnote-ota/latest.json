@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "channel": "internal",
-  "version": "1.0.41",
+  "version": "1.0.42",
   "nativeSchema": 1,
   "bundleUrl": "https://raw.githubusercontent.com/hyunahch/dc_reports/main/bjjnote-ota/bundle.zip",
-  "sha256": "0b73c5d2c407f5d8d45a18a76df260c6dc7b34c54d8d4cb7579eeb5d1ea08a16",
-  "releaseNotes": "11월 23~27일 및 12월 2~5일 수업 기록 38개와 복습 포인트 추가. 오픈가드 패스·방어, 마운트 탈출, 초크, 터틀, 니컷 계열, 레슬업 진입 후보, 스탠딩 가드 풀·테이크다운, 하프가드 공방을 보강. 미확정 변형 구분.",
-  "publishedAt": "2026-12-06T13:23:41.583Z",
-  "sourceCommit": "0edfeb16696fab4b0e9322b585f98251ca700b89",
-  "mirroredAt": "2026-12-06T13:28:54.119Z"
+  "sha256": "a86c2556c67eb45633e9c9160d632cce4ed4365bce0577b210b04d323ad0f205",
+  "releaseNotes": "개인 수업 영상 10개 연결 지원. 최초 1회 연결 코드 입력 후 기기에 보관하며 공개 OTA에는 영상 주소를 노출하지 않습니다. 확인되지 않은 재생시간은 타임코드 연결 보류.",
+  "publishedAt": "2026-12-06T20:59:53.069Z",
+  "sourceCommit": "99d2a7ca0f18cb7ab1f18fa553ed406de91928ed",
+  "mirroredAt": "2026-12-06T21:37:57.141Z"
 }
