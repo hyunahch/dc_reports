@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "channel": "internal",
-  "version": "1.0.45",
+  "version": "1.0.46",
   "nativeSchema": 2,
   "bundleUrl": "https://raw.githubusercontent.com/hyunahch/dc_reports/main/bjjnote-ota/bundle.zip",
-  "sha256": "04a9c4b909193d3c72383c292ec27f187f3d1423a3386282b2d188378a6315aa",
-  "releaseNotes": "하이 마운트 탈출 추가, 전체 164개 기술 참고영상 후보 연결(기존 등록 24개·신규 후보 140개), 개인 수업 영상 및 기존 기록 보존. 참고영상은 재생·세부 시범 검증 전.",
-  "publishedAt": "2026-12-07T21:55:36.180682+00:00",
-  "sourceCommit": "ff2707660bf1291f33fd70302d19e13fff302392",
-  "mirroredAt": "2026-12-07T22:02:00.841Z"
+  "sha256": "94f4c591a83b58d5ea65c24c69d79b3e514c0a24e8618b2dd65feb789412e879",
+  "releaseNotes": "홈 수련 가이드 제거, 140개 기술 참고영상 앱 내 플레이어 및 추가 영상 지원, 영상 검증 안내·외부 링크 유지. 전체 164개 기술 및 개인 기록 보존.",
+  "publishedAt": "2026-12-07T22:47:44.072027+00:00",
+  "sourceCommit": "5ca6d4a056c0adc96106136a16df2be69ee004d9",
+  "mirroredAt": "2026-12-07T22:59:17.781Z"
 }

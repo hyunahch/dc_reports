@@ -1,9 +1,9 @@
 {
   "status": "ready",
-  "version": "1.0.45",
+  "version": "1.0.46",
   "nativeSchema": 2,
   "bundleUrl": "https://raw.githubusercontent.com/hyunahch/dc_reports/main/bjjnote-ota/bundle.zip",
-  "sha256": "04a9c4b909193d3c72383c292ec27f187f3d1423a3386282b2d188378a6315aa",
-  "sourceCommit": "ff2707660bf1291f33fd70302d19e13fff302392",
-  "mirroredAt": "2026-12-07T22:02:00.841Z"
+  "sha256": "94f4c591a83b58d5ea65c24c69d79b3e514c0a24e8618b2dd65feb789412e879",
+  "sourceCommit": "5ca6d4a056c0adc96106136a16df2be69ee004d9",
+  "mirroredAt": "2026-12-07T22:59:17.781Z"
 }
