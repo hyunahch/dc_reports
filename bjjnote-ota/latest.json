@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "channel": "internal",
-  "version": "1.0.46",
+  "version": "1.0.47",
   "nativeSchema": 2,
   "bundleUrl": "https://raw.githubusercontent.com/hyunahch/dc_reports/main/bjjnote-ota/bundle.zip",
-  "sha256": "94f4c591a83b58d5ea65c24c69d79b3e514c0a24e8618b2dd65feb789412e879",
-  "releaseNotes": "홈 수련 가이드 제거, 140개 기술 참고영상 앱 내 플레이어 및 추가 영상 지원, 영상 검증 안내·외부 링크 유지. 전체 164개 기술 및 개인 기록 보존.",
-  "publishedAt": "2026-12-07T22:47:44.072027+00:00",
-  "sourceCommit": "5ca6d4a056c0adc96106136a16df2be69ee004d9",
-  "mirroredAt": "2026-12-07T22:59:17.781Z"
+  "sha256": "f2b0cf096bba70d558958c64dca357de290c9be8f4c5153d26aa4eed5090165a",
+  "releaseNotes": "개인 수업 영상 자동 연결 진단 및 저장 재확인, 누락 영상 10개 복구(29→39개), 날짜별 연결 현황 및 연결된 수업만 보기. 기존 기록과 기술 유지.",
+  "publishedAt": "2026-12-07T23:37:56.096596+00:00",
+  "sourceCommit": "5347ec943aa579cb6827d744a75a73c407efbcc3",
+  "mirroredAt": "2026-12-07T23:45:07.132Z"
 }
