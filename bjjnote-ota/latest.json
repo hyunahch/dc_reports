@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "channel": "internal",
-  "version": "1.0.48",
+  "version": "1.0.49",
   "nativeSchema": 2,
   "bundleUrl": "https://raw.githubusercontent.com/hyunahch/dc_reports/main/bjjnote-ota/bundle.zip",
-  "sha256": "eac57a0621b855aabbc51deb31f2658e9f67730bf3261f085b3c34dcd90dbf7f",
-  "releaseNotes": "11월 4~17일 개인 수업 영상 10개 추가(39→49개), 날짜별 영상 자동 연결 및 기존 수업 기록·기술 보존. 전체 수업 영상 원본 61개 중 49개 주소 확보.",
-  "publishedAt": "2026-12-08T01:00:12.331026+00:00",
-  "sourceCommit": "e80764ed9d6e9581a225cc698a3d6aa44a5950e4",
-  "mirroredAt": "2026-12-08T01:05:23.336Z"
+  "sha256": "b0de8f917a035a25c04fec4833890efeddfb970e70566408e7a4061e1e2a1b66",
+  "releaseNotes": "레그 드래그 패스 설명 영상 2개를 인라인 플레이어로 표시하고 외부 링크 유지. 기존 49개 수업 영상·164개 기술 및 기록 보존.",
+  "publishedAt": "2026-12-08T01:15:45.420800+00:00",
+  "sourceCommit": "98ea2464e65f604d2cc270261ed32dff6bc004fd",
+  "mirroredAt": "2026-12-08T01:38:13.961Z"
 }
