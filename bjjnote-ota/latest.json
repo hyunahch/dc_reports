@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "channel": "internal",
-  "version": "1.0.49",
+  "version": "1.0.50",
   "nativeSchema": 2,
   "bundleUrl": "https://raw.githubusercontent.com/hyunahch/dc_reports/main/bjjnote-ota/bundle.zip",
-  "sha256": "b0de8f917a035a25c04fec4833890efeddfb970e70566408e7a4061e1e2a1b66",
-  "releaseNotes": "레그 드래그 패스 설명 영상 2개를 인라인 플레이어로 표시하고 외부 링크 유지. 기존 49개 수업 영상·164개 기술 및 기록 보존.",
-  "publishedAt": "2026-12-08T01:15:45.420800+00:00",
-  "sourceCommit": "98ea2464e65f604d2cc270261ed32dff6bc004fd",
-  "mirroredAt": "2026-12-08T01:38:13.961Z"
+  "sha256": "2d1d6bbfb046eee39fd40d9e84321893091172beb6e36ce456e853c413ea7912",
+  "releaseNotes": "레그 드래그·니컷·토레안도·X패스·오버언더 5개 기술의 12개 진입 경로 및 36개 단계 설명 보강. 기존 검증 영상·개인 수업 기록 유지. 추가 영상과 신규 설명은 실제 시범 검증 전.",
+  "publishedAt": "2026-12-08T02:10:13.330033+00:00",
+  "sourceCommit": "127e305083189c3f9f0a5f9c7344b60bcef8f51c",
+  "mirroredAt": "2026-12-08T04:52:19.691Z"
 }
