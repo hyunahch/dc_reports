@@ -1,7 +1,7 @@
 {
   "enabled": true,
-  "expectedVersion": "1.0.49",
-  "sourceRunId": 47961013382,
-  "sourceCommit": "98ea2464e65f604d2cc270261ed32dff6bc004fd",
-  "sourceUrl": "https://sdmntprkoreacentral.oaiusercontent.com/files/00000000-3b24-8206-992d-fe5f567c6082/raw?se=2026-12-08T01%3A42%3A58Z&sp=r&sv=2026-06-06&sr=b&scid=a34ae530-51f2-5d2d-9c19-5d2b88cf6218&skoid=3e273c3d-5ea1-4088-9e18-79685531b184&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-07T23%3A46%3A40Z&ske=2026-12-08T23%3A46%3A40Z&sks=b&skv=2026-06-06&sig=EKwhD02m9Qkx7OSBH4UpTY523MkT2tOGBAsF5ba4YjI%3D"
+  "expectedVersion": "1.0.50",
+  "sourceRunId": 47968567876,
+  "sourceCommit": "127e305083189c3f9f0a5f9c7344b60bcef8f51c",
+  "sourceUrl": "https://sdmntprkoreacentral.oaiusercontent.com/files/00000000-6c10-8206-a89f-d6a68591ef0e/raw?se=2026-12-08T04%3A57%3A05Z&sp=r&sv=2026-06-06&sr=b&scid=4bb89fbd-ee6a-5282-8b79-173dc3c8efb0&skoid=3e273c3d-5ea1-4088-9e18-79685531b184&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-08T02%3A38%3A23Z&ske=2026-12-09T02%3A38%3A23Z&sks=b&skv=2026-06-06&sig=4inBMkp32%2B33/fHZtaMWaKpy7Lo3V8raw6pf/EAmU4E%3D"
 }
