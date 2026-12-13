@@ -3,7 +3,7 @@
   "channel": "internal",
   "version": "1.0.51",
   "nativeSchema": 2,
-  "bundleUrl": "https://raw.githubusercontent.com/hyunahch/dc_reports/main/bjjnote-ota/bundle.zip",
+  "bundleUrl": "https://raw.githubusercontent.com/hyunahch/dc_reports/fdc770695ebb25d873fddab0a3114df6deb66bb0/bjjnote-ota/bundle.zip",
   "sha256": "071f6cb526ae835664a6ea142daa5a6049f7aa279f2f95acab03a903d302fec2",
   "releaseNotes": "홈을 월별 수련 현황·최근 수업·복습 중심으로 개편하고, 노트를 수업 기록 전용으로 정리했습니다. 모든 수업은 처음에 접혀 있고 홈에서 최근 수업을 바로 열 수 있습니다. 기존 기술 및 개인 영상 연결 데이터 유지.",
   "publishedAt": "2026-12-13T01:37:41.685Z",
