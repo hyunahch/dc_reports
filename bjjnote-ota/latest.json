@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "channel": "internal",
-  "version": "1.0.54",
+  "version": "1.0.55",
   "nativeSchema": 2,
-  "bundleUrl": "https://raw.githubusercontent.com/hyunahch/dc_reports/cdd117e9fef4a46db535122edd03281624cf6a42/bjjnote-ota/bundle.zip",
-  "sha256": "51ada61ed99c95ba2aa6413c9787b8bb4a59604a90750f1c7c44ad37fdf07318",
-  "releaseNotes": "개인 수업 영상 16개를 추가하고 기존 49개 연결을 보존했습니다. 수업노트에서 영상으로 이동할 수 있습니다.",
-  "publishedAt": "2026-12-17T21:19:20.744Z",
-  "sourceCommit": "394db0d2a0774bfc98cb8256de5463a3124c60b8",
-  "mirroredAt": "2026-12-17T21:19:20.744Z"
+  "bundleUrl": "https://raw.githubusercontent.com/hyunahch/dc_reports/71d85704090b6118bb7ba49f280fda50eb9cad8b/bjjnote-ota/bundle.zip",
+  "sha256": "da3c93cfe06f4f00b3d5bd5392651cde0824a0fdcbb0a8ba2b62131abf08ea57",
+  "releaseNotes": "12월 14~17일 타란튤라 가드 수업 기록과 관련 기술·연계를 추가했습니다. 수업 영상 4개를 연결하여 기존 65개를 포함한 69개를 제공합니다.",
+  "publishedAt": "2026-12-19T05:48:28.000Z",
+  "sourceCommit": "5fdaaff65ff8fbe9c6ec46b52282d94e693146e2",
+  "mirroredAt": "2026-12-19T05:48:28.000Z"
 }
