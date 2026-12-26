@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "channel": "internal",
-  "version": "1.0.56",
+  "version": "1.0.57",
   "nativeSchema": 2,
-  "bundleUrl": "https://raw.githubusercontent.com/hyunahch/dc_reports/de7ef30b389ae92b4c5c3a9f6b1f4827d3eacb04/bjjnote-ota/bundle.zip",
-  "sha256": "5de05da368a982c446ecae0237a71826f73f20d2378eaf7b49b95aa9eaf9a6db",
-  "releaseNotes": "10월 13일 수업 영상을 추가 연결했습니다. 전체 수업 원본 영상 70개 연결 및 기존 영상 69개 보존.",
-  "publishedAt": "2026-12-20T00:24:05.000Z",
-  "sourceCommit": "04b93dd9807a2b1b500ab93e0374354387238711",
-  "mirroredAt": "2026-12-20T00:24:05.000Z"
+  "bundleUrl": "https://raw.githubusercontent.com/hyunahch/dc_reports/477026eae41821e740b61c038513780d12384172/bjjnote-ota/bundle.zip",
+  "sha256": "7dc310e0faed86e4d888538845246c7cbdf1c5cb5956d32734ee0ff7a1fefeea",
+  "releaseNotes": "12월 18·19·21·22·24·26일 수업노트 및 개인 영상 6개 추가. 전체 71일·76개 원본 연결, 기존 70개 보존. 타임코드 링크는 검증 대기.",
+  "publishedAt": "2026-12-26T05:37:28.964Z",
+  "sourceCommit": "babea1bba49f8871a6623d81f3ab5b3583530c76",
+  "mirroredAt": "2026-12-26T05:37:28.964Z"
 }
